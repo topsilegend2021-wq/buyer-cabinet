@@ -1,0 +1,12 @@
+{
+  "name": "buyer-cabinet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Прототип кабинета покупателя: этап заявки, подобранные товары, сумма и счёт",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1",
+    "test": "node --test"
+  }
+}
